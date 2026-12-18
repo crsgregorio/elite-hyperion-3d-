@@ -1,7 +1,7 @@
 {
   "appId": "com.carlosgregorio.elitehyperion3d",
   "appName": "ELITE: HYPERION 3D",
-  "webDir": ".",
+  "webDir": "www",
   "android": {
     "allowMixedContent": false,
     "captureInput": true,
